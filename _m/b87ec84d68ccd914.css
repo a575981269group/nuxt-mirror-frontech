@@ -1,0 +1,35 @@
+
+    .article-button-inquiry-button{
+        display: flex;
+        padding: 16px 15px;
+        justify-content: center;
+        align-items: center;
+        align-self: stretch;
+        border-radius: 16px;
+        background: #EEEEEC;
+        box-shadow: 0 2px 4px -2px rgba(13, 13, 18, 0.04);
+        cursor: pointer;
+    }
+    .article-button-inquiry-button span{
+        font-weight: 500;
+        margin-right:10px;
+    }
+    .articleContentsbuttonInquiry .modal__footer{
+        display: none;
+    }
+    .articleContentsbuttonInquiry input[type="text"]~.unit-form__label .unit-form__label-text, .articleContentsbuttonInquiry .unit-form__select-box .unit-form__label-text{
+        max-width: 100%;
+        display: inline-block;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        vertical-align: bottom;
+    }
+    .articleContentsbuttonInquiry input[type="text"]~.unit-form__label, .articleContentsbuttonInquiry .unit-form__select-box .unit-form__label{
+        display: flex;
+        max-width: 100%;
+        padding-right: 42px;
+    }
+    .articleContentsbuttonInquiry .modal__title {
+        font-weight: bold;
+    }

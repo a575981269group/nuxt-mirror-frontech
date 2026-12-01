@@ -1,0 +1,39 @@
+
+
+#unit-ba6voQsdoN video {  max-height: 945px;  object-fit: cover;}
+
+#cell-dIMeyQ3p3O .swiper-container,#cell-eOBOgxLHtS .swiper-container {
+    touch-action: none;    pointer-events: none;}
+    
+#cell-dIMeyQ3p3O .swiper-wrapper,#cell-eOBOgxLHtS .swiper-wrapper{
+    transform: translate3d(0px,0,0) !important;    transition:none !important;}
+
+
+
+
+#unit-uQOblH6c94 .unit-list__subtitle {  opacity: 1;  
+  min-height: 24px;
+  display:flex;
+  align-items:center;
+  padding-right:8px;
+  border-radius:6px;
+  position: relative;
+  overflow: hidden;
+}
+/*底层进度条DOM，放在文字下层*/
+#unit-uQOblH6c94 .progress-underlay{
+  position:absolute;
+  left:0;
+  top:50%;
+  transform: translateY(-50%);
+  width:100%;
+  height:15px;
+  border-radius:50px;
+  z-index:1;
+}
+/*文字提升层级，在进度条上面*/
+#unit-uQOblH6c94 .unit-list__subtitle .text_ellipsis{
+  position: relative;
+  z-index:2;
+  padding-left:6px;
+}
