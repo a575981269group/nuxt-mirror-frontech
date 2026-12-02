@@ -1,0 +1,47 @@
+#unit-xTpBa7idue .base-image__item:hover img{transform: scale(1.2);}
+#unit-xTpBa7idue.base-image__item{overflow: hidden;}
+#unit-xTpBa7idue .base-image__img{transition-duration: 1.5s;}
+#unit-VbgE909Pkk .base-image__item:hover img{transform: scale(1.2);}
+#unit-VbgE909Pkk.base-image__item{overflow: hidden;}
+#unit-VbgE909Pkk .base-image__img{transition-duration: 1.5s;}
+
+#module-Q5mii2zo99 .base-image__item:hover img{transform: scale(1.2);}
+#module-Q5mii2zo99 .base-image__item{overflow: hidden;}
+#module-Q5mii2zo99 .base-image__img{transition-duration: 1.5s;}
+
+@media (min-width:1200px){
+#module-4h49eYrQtz .base-button__inner:hover{color: rgb(109 140 219) !important;}
+#unit-yzRs4voT65 .unit-list__subtitle{opacity: 1;padding-right: 3vw;}
+#unit-yzRs4voT65 .base-button{margin-top: 1vw;}
+#unit-yzRs4voT65 .unit-list__text{padding-bottom: 9vw;}
+#unit-yzRs4voT65 .unit-list__text-inner{width: 54%;}
+#unit-yzRs4voT65 .unit-list__description{padding-top: 0vw;}
+#module-Hj3OKIwYqy #unit-11fltMPyi8 .base-video__play{width: px;height: px;background: rgb(21 75 215);}
+#unit-ltnjjXJlRH .unit-list__item{border-right: solid 1px #00000021;}
+#module-f6gsCfwNEb #unit-q8eaVNh47A .read_more{float: right;}
+#module-f6gsCfwNEb .unit-list__article{float: left;}
+#unit-q8eaVNh47A .read_more{margin-top: 0;}
+#unit-q8eaVNh47A .unit-list__item-inner{border-top: 0px solid rgb(0 0 0);}
+#module-f6gsCfwNEb .swiper-container{padding: 1vw;}
+#module-f6gsCfwNEb .unit-list__item{border-top: solid 1px #00000036;padding: 1.5vw;border-bottom: solid 1px #00000036;}
+#module-f6gsCfwNEb .unit-list__item:nth-child(1){;border-bottom: solid 0px #000;}
+#module-f6gsCfwNEb .unit-list__item:nth-child(2){;border-bottom: solid 0px #000;}
+}
+
+@media (max-width: 640px){
+.unit-detail-html-tabs__content-html{padding: 0;}
+.unit-header-menu__nav__item-link.active{color: #2689cf !important;}
+#module-f6gsCfwNEb .unit-list__item{border-top: solid 1px #00000036;padding:5vw 1.5vw;border-bottom: solid 1px #00000036;}
+#module-f6gsCfwNEb .unit-list__item:nth-child(1){;border-bottom: solid 0px #000;}
+#module-f6gsCfwNEb .unit-list__item:nth-child(2){;border-bottom: solid 0px #000;}
+}
+
+#module-4abtvyQWAQ #unit-hdMUxL4xQe .unit-text__item span{text-decoration-color: #154bd7!important;}
+#unit-QBkqBVPltj .unit-text__item span{text-decoration-color: #154bd7!important;}
+#unit-0QLhlqzthW .unit-text__item span{text-decoration-color: #154bd7!important;}
+#unit-w57EVqgKwz .unit-text__item span{text-decoration-color: #154bd7!important;}
+#unit-ltnjjXJlRH .unit-list__item .unit-list__image{display: none;}
+#unit-qlDXImscD3 .unit-map__iframe{padding: 0;}
+
+.unit-detail_item>div{font-family: "Raleway Regular" !important;}
+#unit-qQMltoQxU5PV0ip [ce-data-type="inner"] {height: 100%;}

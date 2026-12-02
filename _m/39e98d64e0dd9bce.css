@@ -1,0 +1,70 @@
+#unit-tlyTtMTILz .unit-tabs__header .unit-tabs__nav-wrap {     width: auto !important;  border: solid 0px #e5e5e5;   padding: 0.5rem 0.5rem;;  background: #e7e7e7;border-radius: 100px;}
+
+#unit-tlyTtMTILz .unit-tabs__header .unit-tabs__nav-wrap {  position: relative;}
+#unit-tlyTtMTILz .unit-tabs__header .unit-tabs__nav-wrap::before {  content: "";border-radius: 100px;  position:absolute;
+  z-index:0;  top:0;  bottom:0;  left:0;  width:100%;  background:#fff;}
+#unit-tlyTtMTILz .unit-tabs__nav-wrap .unit-tabs__nav-item {
+  position:relative;  z-index:1;}
+
+
+
+#unit-Jzc9ljIhd0 .unit-list__content, #unit-Jnu79nZLrn .unit-list__content,
+#unit-E7I4Eso19T .unit-list__content, #unit-FxssLbssek .unit-list__content, #unit-mjUKUmV7oQ .unit-list__content {
+    padding: 15px 0;}
+    
+    #unit-4H6mOQj8CW .unit-list__content,
+    #unit-eqiyoBzd4U .unit-list__content {    align-items: center;  align-content: center !important;}
+  
+ #unit-XYd22s2cbL .unit-list__description,  #unit-lcu5GQFiZ1 .unit-list__description ,  #unit-q8IUhFh4qj .unit-list__description, #unit-lUQnpQUMYr .unit-list__description,
+ #unit-BiHsD8QNKR .unit-list__description,#unit-g75ThXjEtZ .unit-list__description,#unit-g9kyj1jhH0 .unit-list__description,
+ #unit-NsgMM3eQgY .unit-list__description {          opacity: 1;    }
+
+#unit-VihGtp6Ik7 .swiper-slide {        align-items: self-start;          }
+#unit-lcu5GQFiZ1 .unit-list__description {    text-align:  left !important;}
+#unit-KED7O3115H .unit-list__subtitle, #unit-irVuFwgu74 .unit-list__subtitle, #unit-DjdbEUK4xw .unit-list__subtitle, #unit-iVU58b7fXp .unit-list__subtitle, 
+#unit-I15T38inWq .unit-list__subtitle, #unit-SqMkmffbpg .unit-list__subtitle, #unit-T1Ml5IMKEW .unit-list__subtitle, #unit-EsnP47OzVm .unit-list__subtitle, #unit-A8n2m5QEkh .unit-list__subtitle {   
+    opacity: 1;}
+    
+ #unit-BiHsD8QNKR .unit-list__a:hover img {    transform: none;} 
+#unit-ba6voQsdoN .unit-list__text {     padding-top: 7rem;}
+#unit-OcHBuy09VL .unit-list__title span {font-size: 50%; }
+ #unit-uQOblH6c94 .unit-list__content {    padding: 10px 15px;}
+
+#unit-OcHBuy09VL .unit-list__subtitle,#unit-XYd22s2cbL .unit-list__subtitle {      font-weight: 700; opacity: 1;}
+#unit-lcu5GQFiZ1 .unit-list__description {       text-align: right;}
+#unit-lcu5GQFiZ1 .unit-list__title span {font-size: 50%; }
+.unit-list-10 .unit-list__item-inner {    padding: 2rem;}
+.unit-list-10 .unit-list__text {     margin-top: 0;  }
+
+#unit-XYd22s2cbL .unit-list__subtitle span {        border: 1px solid  rgb(211 211 211);    border-radius: 4rem;  
+padding: 0 16px;    margin-right: 5px;    margin-bottom: 5px;    display: inline-table;margin-top: 6px;    backdrop-filter: blur(5px);    font-size: 14px;    color: #666;    font-family: 'Arial';}
+#unit-2rDYgGmVDo .unit-list__subtitle  {    opacity: 1;    margin: 0;}
+
+#unit-2rDYgGmVDo .unit-list__title {        width: 20%;}
+#unit-pCUZ9nWgmp .unit-list__content {    padding: 0;}
+
+ #unit-XYd22s2cbL a.base-button__inner.btn.custom-color{    padding: 2px;        background: transparent;    background-color: transparent; border-radius: 0;
+    color: var(--main-color);   border-top: none;    border-left: none;    border-right: none;    border-bottom: solid 2px var(--main-color);}
+    
+    
+ @media (min-width: 1200px) {   
+ #unit-tlyTtMTILz .unit-tabs__header{  max-width: 500px;  margin:0 auto;}
+ 
+ }
+@media (max-width: 1032px) {     
+#unit-tlyTtMTILz .unit-tabs__nav-wrap .unit-tabs__nav-item.active .unit-tabs__item-inner {       margin-right: 2.5rem;}
+#unit-tlyTtMTILz .unit-tabs__header .unit-tabs__nav-wrap {     width: auto !important;  border: solid 0px #e5e5e5;   padding: 1rem;;  background: #e7e7e7;border-radius: 100px;}
+#unit-ahSit0YjVd .unit-list__text {       padding-bottom: 52rem;}
+
+}
+
+@media (max-width: 1500px) and (min-width: 1200px) { 
+    .container {        padding-left: 5rem;        padding-right:  5rem;       }
+#unit-ba6voQsdoN .unit-list__text {        padding-left: 5rem;}
+
+ }
+
+@media (max-width: 568px) {     
+#unit-ahSit0YjVd .unit-list__text {       padding-bottom: 23rem;}
+
+}
