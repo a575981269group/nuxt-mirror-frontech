@@ -35,12 +35,20 @@
               TITLE: esc(dec(p.title))
             });
           }).join('');
+          window.__WP_PRODUCTS = all.map(function (p) {
+            return {
+              title: dec(p.title),
+              slug: p.slug,
+              href: fill(C.urlTpl, { SLUG: p.slug }),
+              img: abs(p.cover || '')
+            };
+          });
           document.querySelectorAll('.pagination, ul.pagination, .page-numbers').forEach(function (e) { e.remove(); });
           if (C.onReady) C.onReady(grid);
+          document.dispatchEvent(new CustomEvent('wp-catalog-loaded', { detail: window.__WP_PRODUCTS }));
         })
-        .catch(function (e) {
+        .catch(function () {
           grid.innerHTML = '<div style="padding:40px 0;opacity:.6">Products are temporarily unavailable.</div>';
-          console.error(e);
         });
     })();
   }
@@ -79,17 +87,35 @@
   }
 
   function loadProduct() {
-    var titleEl = document.querySelector('[data-wp-title]');
+    var q = new URLSearchParams(location.search);
+    var qslug = q.get('slug');
+    var slugPath = slugFromPath();
+    var hasCatalog = !!document.getElementById('wp-catalog');
     /* 列表页既没有 slug 参数也没有详情路径时不执行详情渲染 */
-    if (!/[?&]slug=/.test(location.search) && !slugFromPath() && document.getElementById('wp-catalog')) return;
+    if (hasCatalog && !qslug) return;
+    var hasHook = !!document.querySelector('[data-wp-title],[data-wp-desc],[data-wp-gallery],[data-wp-crumb],[data-wp-cat],[data-wp-model],[data-wp-specs]');
+    if (!qslug && !slugPath && !hasHook) return;
+
+    var titleEl = document.querySelector('[data-wp-title]');
+    /* 模板没有标题槽位时自动创建唯一 H1 */
     if (!titleEl) {
-      titleEl = document.createElement('h1'); titleEl.setAttribute('data-wp-title', '');
+      titleEl = document.createElement('h1');
+      titleEl.setAttribute('data-wp-title', '');
       var anchor = document.querySelector('[data-wp-desc]');
       if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(titleEl, anchor);
       else document.body.insertBefore(titleEl, document.body.firstChild);
+    } else if (titleEl.tagName !== 'H1') {
+      /* 详情标题必须是 H1：把模板里占位的 span/div 槽位替换为 h1，保留子节点与样式 */
+      var h1 = document.createElement('h1');
+      h1.setAttribute('data-wp-title', '');
+      if (titleEl.className) h1.className = titleEl.className;
+      if (titleEl.style && titleEl.style.cssText) h1.style.cssText = titleEl.style.cssText;
+      while (titleEl.firstChild) h1.appendChild(titleEl.firstChild);
+      titleEl.parentNode.replaceChild(h1, titleEl);
+      titleEl = h1;
     }
-    var q = new URLSearchParams(location.search);
-    var slug = q.get('slug') || slugFromPath() || C.defaultSlug;
+
+    var slug = qslug || slugPath || C.defaultSlug;
     if (!slug) { titleEl.textContent = 'Product not found'; return; }
     fetchJSON(API + '/products/' + encodeURIComponent(slug)).then(function (p) {
       titleEl.textContent = dec(p.title);
@@ -173,9 +199,9 @@
       var crumbCat = document.querySelector('[data-wp-cat]');
       if (crumbCat && p.categories && p.categories[0]) crumbCat.textContent = p.categories[0].name;
       document.dispatchEvent(new CustomEvent('wp-product-loaded', { detail: p }));
-    }).catch(function (e) {
+    }).catch(function () {
+      /* 商品不存在时走静态兜底，不向控制台抛错 */
       titleEl.textContent = 'Product not found';
-      console.error(e);
     });
   }
 
