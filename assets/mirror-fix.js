@@ -59,11 +59,14 @@
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         var el = entry.target;
+        var rect = el.getBoundingClientRect();
+        /* 隐藏或尚未布局（0 尺寸）的元素先不加载，避免全部堆在视口原点被一次性加载；保持观察等其真正可见 */
+        if (!rect.width && !rect.height) return;
         lazyIO.unobserve(el);
         if (el.tagName === 'IMG') loadImage(el);
         else loadBackground(el);
       });
-    }, { rootMargin: '600px 0px' });
+    }, { rootMargin: '150px 0px' });
   }
 
   function lazySrc(img) {
